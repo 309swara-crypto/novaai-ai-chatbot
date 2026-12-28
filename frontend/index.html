@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NovaAI - Your Friendly AI</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="chat-box">
+  <div class="header">
+    <h1>🤖 NovaAI</h1>
+    <p>Your friendly AI assistant</p>
+    <button id="newChatBtn">+ New Chat</button>
+  </div>
+
+  <div id="messages" class="messages">
+    <div class="msg bot">Hi! Main NovaAI hu, me apki help karunga 😊</div>
+  </div>
+
+  <form id="chatForm" class="input-row">
+    <button type="button" id="photoBtn">📷</button>
+    <input type="file" id="photoInput" accept="image/*" hidden />
+    <input id="userInput" type="text" placeholder="Message likho..." autocomplete="off" />
+    <button type="button" id="micBtn">🎤</button>
+    <button type="submit">Send</button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
