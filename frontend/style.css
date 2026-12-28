@@ -15,4 +15,4 @@ body { background: linear-gradient(135deg, #667eea, #764ba2); min-height: 100vh;
 background: linear-gradient(135deg, #667eea, #764ba2); color: #fff; 
 font-size: 15px; cursor: pointer;
 .input-row input { min-width: 0; }
-.input-row button { padding: 12px 14px; flex-shrink: 0; } }
+.input-row button { padding: 12px 14px; flex-shrink: 0; } 
